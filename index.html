@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Funds Tracker</title>
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+
+    <div class="container">
+        <div class="total-display">
+            <h2>Total amount you have :</h2>
+            <h1 id="total-amount">0.00 /=</h1>
+        </div>
+
+        <div class="transaction-list">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Note</th>
+                        <th>Funds</th>
+                    </tr>
+                </thead>
+                <tbody id="transaction-table-body">
+                    </tbody>
+            </table>
+        </div>
+
+        <div class="input-area">
+            <input type="text" id="note-input" placeholder="Enter Note">
+            <input type="number" id="amount-input" placeholder="Enter Amount">
+            <button id="income-btn">Income</button>
+            <button id="outgoing-btn">Outgoing</button>
+        </div>
+    </div>
+
+    <script src="JS/script.js"></script>
+</body>
+</html>

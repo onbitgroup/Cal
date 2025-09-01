@@ -1,0 +1,67 @@
+body {
+    font-family: sans-serif;
+    background-color: #f0f2f5;
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+.container {
+    width: 100%;
+    max-width: 600px;
+    background: white;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    border-radius: 8px;
+    overflow: hidden;
+}
+.total-display {
+    padding: 20px;
+    background-color: #e9ecef;
+    text-align: center;
+}
+#total-amount {
+    color: #28a745;
+    margin: 0;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+th, td {
+    padding: 15px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+th {
+    background-color: #6c757d;
+    color: white;
+}
+/* Style for positive and negative amounts */
+.amount-income { color: #28a745; }
+.amount-outgoing { color: #dc3545; }
+.input-area {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0;
+}
+input, button {
+    padding: 15px;
+    border: none;
+    font-size: 16px;
+}
+input {
+    grid-column: span 2;
+    background-color: #f8f9fa;
+    border-bottom: 1px solid #ddd;
+}
+#income-btn {
+    background-color: #28a745;
+    color: white;
+    cursor: pointer;
+}
+#outgoing-btn {
+    background-color: #dc3545;
+    color: white;
+    cursor: pointer;
+}
